@@ -23,12 +23,12 @@ Grundlegende Konfiguration:
 Damit haben Sie die Grundlage für eine Zusammenarbeit gelegt und gleichzeitig die Voraussetzungen geschaffen, um lokal bei sich mit git zu versionieren.
 ## SASS
 SASS ist ein so genannter „Präprozessor“ für CSS. Damit lässt sich viel angenehmer mit CSS arbeiten. Um SASS installieren zu können, braucht man Ruby.
-sudo npm install –g sass
+`sudo npm install –g sass`
 Sie werden Ihr Passwort eingeben müssen (wegen sudo -> damit bekommt man für diesen Befehl Administrationsrechte)
 Mit dem „-g“ installieren Sie SASS so, dass Sie über jeden Ordner auf Ihrem Rechner darauf zugreifen können.
 ## Gulp
 Der Letzte im Bund ist der Projektmanager Gulp.
-npm install –g gulp
+`npm install –g gulp`
 Damit installieren Sie auch Gulp Systemweit.
 ## GitHub
 Damit ein Rechner – und Systemübergreifende Zusammenarbeit möglich wird, gibt es GitHub. Damit ich Ihnen so genannte „Repositories“ freigeben kann, müssen Sie sich bei GitHub anmelden.
