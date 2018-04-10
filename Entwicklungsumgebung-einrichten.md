@@ -12,9 +12,13 @@ https://git-scm.com/
 Folgen Sie der Installations – Anleitung.
 Grundlegende Konfiguration:
 `git config –global user.name „Mein Name“`
+
 `git config –global user.email mein@mailadresse.com`
+
 `git config –global core.autocrlf`
+
 `git config –list`
+
 
 Damit haben Sie die Grundlage für eine Zusammenarbeit gelegt und gleichzeitig die Voraussetzungen geschaffen, um lokal bei sich mit git zu versionieren.
 ## SASS
